@@ -1,0 +1,4 @@
+Google WebView146.0.7680.164 minAPI29.
+Source https://github.com/JonaNorman/WebViewPackage/releases/download/google/146.0.7680.164_min29_arm32+64.apk
+SHA2568c6fad2d59553f5cd8b00065321bfbf912fb2e90b07076326b57a8449afed221
+APK signer SHA2566faf3c4140407473400934d117815a21af1cfefc5c0bee61c858bc3d72ba6fe5

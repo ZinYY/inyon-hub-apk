@@ -1,0 +1,18 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'tech.inyon.hub'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'tech.inyon.hub'
+        minSdk 29
+        targetSdk 34
+        ndk { abiFilters 'arm64-v8a' }
+        testInstrumentationRunner 'tech.inyon.hub.SmokeTests'
+        versionCode 23
+        versionName '0.1.22'
+    }
+    androidResources { noCompress += ['apk'] }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies { implementation project(':core'); implementation 'org.chromium.net:cronet-embedded:143.7445.0' }
+
